@@ -52,10 +52,11 @@ gallery: []
 releaseNotes: >-
   Kinopeer now sends its maintainers error reports and usage statistics, never
   with titles, searches, release names, file paths, addresses or keys. Turn
-  either off in Settings → Privacy, where See the data sent shows what went
-  out; the privacy policy says what is sent and how long it's kept. A download
-  with Notify when finished on can show its progress on an iPhone's Lock Screen
-  as a Live Activity through the Notify! app.
+  either off in Settings → Privacy, where See the data sent shows the
+  statistics sent and an example error report; the privacy policy says what is
+  sent and how long it's kept. A download with Notify when finished on can show
+  its progress on an iPhone's Lock Screen as a Live Activity through the Notify!
+  app, which sends the download's title to Notify!'s servers.
 dependencies:
   - qbittorrent
   - prowlarr
