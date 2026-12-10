@@ -56,7 +56,7 @@ releaseNotes: >-
   statistics sent and an example error report; the privacy policy says what is
   sent and how long it's kept. A download with Notify when finished on can show
   its progress on an iPhone's Lock Screen as a Live Activity through the Notify!
-  app, which sends the download's title to Notify!'s servers.
+  app; the download's title goes to Notify!'s servers.
 dependencies:
   - qbittorrent
   - prowlarr
