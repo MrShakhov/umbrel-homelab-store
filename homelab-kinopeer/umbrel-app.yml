@@ -4,7 +4,7 @@ name: Kinopeer
 tagline: Find movies and series, pick a release, download it with qBittorrent
 icon: https://raw.githubusercontent.com/MrShakhov/umbrel-homelab-store/main/homelab-kinopeer/icon.svg
 category: media
-version: "1.3.0"
+version: "1.4.0"
 port: 8797
 description: >-
   Kinopeer is a qBittorrent web UI built around movies and TV series. Find a
@@ -50,12 +50,13 @@ repo: https://github.com/kinopeer/kinopeer
 support: https://github.com/kinopeer/kinopeer/issues
 gallery: []
 releaseNotes: >-
-  Kinopeer can name a movie's or a series' files for a media server such as
-  Jellyfin, from the torrent's menu or when adding, with the TMDB id in folder
-  names as an option. When a download doesn't fit, the add sheet lists torrents
-  to delete to free up space. A title's releases can be searched by an edited
-  query and, for titles in other scripts, by their English name too, and each
-  filter shows how many releases it would leave.
+  Kinopeer now sends its maintainers error reports and usage statistics, never
+  with titles, searches, release names, file paths, addresses or keys. Turn
+  either off in Settings → Privacy, where See the data sent shows the
+  statistics sent and an example error report; the privacy policy says what is
+  sent and how long it's kept. A download with Notify when finished on can show
+  its progress on an iPhone's Lock Screen as a Live Activity through the Notify!
+  app; the download's title goes to Notify!'s servers.
 dependencies:
   - qbittorrent
   - prowlarr

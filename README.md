@@ -255,6 +255,10 @@ ideas are in the [Kinopeer repository](https://github.com/kinopeer/kinopeer).
 - **TMDB:** needs no setup. Without a key of your own, Kinopeer's server sends TMDB calls through Kinopeer's TMDB proxy
   on Cloudflare. A free [TMDB API key](https://www.themoviedb.org/settings/api) entered in Settings is kept on your Umbrel,
   in the app's data folder, and TMDB calls then go to TMDB directly.
+- **Telemetry:** from 1.4.0, Kinopeer sends its maintainers error reports and usage statistics, on until turned off in
+  Settings → Privacy ([what is sent](https://github.com/kinopeer/kinopeer/blob/main/PRIVACY.md)). The package sets
+  `KINOPEER_INSTALL: umbrel`, so the statistics count Umbrel's installs apart and Kinopeer doesn't check GitHub for
+  new versions, since Umbrel offers its updates.
 - The UI is behind Umbrel's login through `app_proxy`.
 
 Kinopeer was called Kinoseed up to 0.7.0 (`homelab-kinoseed`, port 8795), which left this store with 0.7.1. An Umbrel
