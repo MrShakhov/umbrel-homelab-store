@@ -8,7 +8,7 @@ services:
       APP_PORT: 8080
 
   web:
-    image: ghcr.io/kinopeer/kinopeer:1.4.0@sha256:12612fb9e6fb0f1259475dc05090d3e3771d01d237df1f18da5b4855afc81dfe
+    image: ghcr.io/kinopeer/kinopeer:1.5.0@sha256:cf43c724e159fe287f129c742d50d17d9ec8a47f8617d52edb933049002cb259
     restart: on-failure
     user: "1000:1000"
     environment:
