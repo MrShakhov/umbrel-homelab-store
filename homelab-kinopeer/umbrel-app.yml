@@ -4,7 +4,7 @@ name: Kinopeer
 tagline: Find movies and series, pick a release, download it with qBittorrent
 icon: https://raw.githubusercontent.com/MrShakhov/umbrel-homelab-store/main/homelab-kinopeer/icon.svg
 category: media
-version: "1.5.0"
+version: "1.6.0"
 port: 8797
 description: >-
   Kinopeer is a qBittorrent web UI built around movies and TV series. Find a
@@ -50,9 +50,22 @@ repo: https://github.com/kinopeer/kinopeer
 support: https://github.com/kinopeer/kinopeer/issues
 gallery: []
 releaseNotes: >-
-  On a phone, sheets now suit one hand: a tall sheet opens within your thumb's
-  reach and rises as you scroll it, a swipe down anywhere on it closes it, and
-  a sheet opened from another opens over it and takes you back when it closes.
+  qBittorrent is now set up right in Kinopeer.
+
+
+  - **Categories.** Create a category while adding a release, and new downloads
+  can go to its folder by themselves.
+
+  - **Speed and queue.** Speed limits and the queue are in Settings, and
+  Download now starts a torrent past the queue.
+
+  - **Incomplete downloads apart.** Keep them in a folder of their own, so a
+  media server sees only finished files.
+
+  - **When downloads are slow.** Kinopeer warns when other peers can't connect
+  to qBittorrent.
+
+
   And a few small visual improvements.
 dependencies:
   - qbittorrent
